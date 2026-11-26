@@ -2,7 +2,7 @@
 
 *Product discovery for an app that helps people choose a safer walking route at night. A personal project by [Marta Pereira](https://linkedin.com/in/martamspereira), built in the open.*
 
-> **Status:** discovery and early prototype · **Next:** first tests with potential users
+> **Status:** discovery and clickable prototype · **Try it:** [urban-safety-app.lovable.app](https://urban-safety-app.lovable.app) · **Next:** first tests with potential users
 
 ---
 
@@ -40,7 +40,7 @@ People walking an **unfamiliar** area at night, starting with newcomers to the c
 - [x] Problem, target users and scope of a first version
 - [x] Features prioritised by value and effort
 - [x] User flow and low-fidelity wireframes
-- [x] Early prototype (built with AI tools)
+- [x] Clickable prototype built with AI tools (Lovable): [try it here](https://urban-safety-app.lovable.app). Routes, times and reasons are example data
 - [ ] First sessions with potential users: interviews + route comparison test
 - [ ] Usability test of the wireframes with 3–5 people
 - [ ] Decide: build the MVP, adjust, or stop, based on the results
